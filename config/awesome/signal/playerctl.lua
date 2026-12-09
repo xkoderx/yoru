@@ -4,9 +4,9 @@ local playerctl = {}
 local instance = nil
 
 local function new()
-	return bling.signal.playerctl.lib({
+	return bling.signal.playerctl.cli({
 		update_on_activity = true,
-		player = { "spotify", "mpd", "%any" },
+		player = { "mpv", "vlc", "%any" },
 		debounce_delay = 1,
 	})
 end

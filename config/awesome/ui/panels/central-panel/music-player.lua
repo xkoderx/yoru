@@ -97,10 +97,10 @@ local function volume_control()
 	volume:buttons(gears.table.join(
 		-- Scroll - Increase or decrease volume
 		awful.button({}, 4, function()
-			awful.spawn.with_shell("playerctl volume 0.05+")
+			awful.spawn.with_shell("playerctl --player=mpv,vlc,%any volume 0.05+")
 		end),
 		awful.button({}, 5, function()
-			awful.spawn.with_shell("playerctl volume 0.05-")
+			awful.spawn.with_shell("playerctl --player=mpv,vlc,%any volume 0.05-")
 		end)
 	))
 
